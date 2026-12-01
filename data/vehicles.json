@@ -11244,6 +11244,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/cn_t_34_85_d_5t"
   },
   {
+    "id": "cn_t_34_85_tpo_50",
+    "name": "T-34-85 (TPO-50)",
+    "nation": "china",
+    "rank": 3,
+    "br": {
+      "ab": 5.7,
+      "rb": 5.7,
+      "sb": 5.7
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "cn_t_34_85_tpo_50",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": true,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/cn_t_34_85_tpo_50.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50"
+  },
+  {
     "id": "cn_type_58",
     "name": "T-34-85 Gai",
     "nation": "china",
