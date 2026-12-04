@@ -21,6 +21,27 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/fa_18a_hug_2_raaf"
   },
   {
+    "id": "mig_29k_india",
+    "name": "▄MiG-29K",
+    "nation": "britain",
+    "rank": 8,
+    "br": {
+      "ab": 14,
+      "rb": 14,
+      "sb": 14,
+      "rbGround": 13.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "mig_29k_india",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29k_india.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29k_india"
+  },
+  {
     "id": "saab_jas39c_south_africa",
     "name": "▄JAS39C",
     "nation": "britain",
@@ -2046,6 +2067,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/uk_battleship_duke_of_york.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/uk_battleship_duke_of_york"
+  },
+  {
+    "id": "uk_battleship_king_georg_v",
+    "name": "HMS King George V",
+    "nation": "britain",
+    "rank": 6,
+    "br": {
+      "ab": 8,
+      "rb": 8,
+      "sb": 8
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "uk_battleship_king_georg_v",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/uk_battleship_king_georg_v.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/uk_battleship_king_georg_v"
   },
   {
     "id": "uk_battlecruiser_hood",
@@ -7973,6 +8014,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/uk_daimler_mk_2"
   },
   {
+    "id": "spad_13",
+    "name": "SPAD S.XIII",
+    "nation": "britain",
+    "rank": 1,
+    "br": {
+      "ab": 1,
+      "rb": 1,
+      "sb": 1
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "spad_13",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/spad_13.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/spad_13"
+  },
+  {
     "id": "spad_13_event",
     "name": "SPAD S.XIII",
     "nation": "britain",
@@ -8574,6 +8635,27 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/j_11b.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/j_11b"
+  },
+  {
+    "id": "j_15",
+    "name": "J-15",
+    "nation": "china",
+    "rank": 8,
+    "br": {
+      "ab": 14,
+      "rb": 14,
+      "sb": 14,
+      "rbGround": 13.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "j_15",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/j_15.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/j_15"
   },
   {
     "id": "f_16a_block_20_mlu",
@@ -9244,6 +9326,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/j_8b.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/j_8b"
+  },
+  {
+    "id": "cn_vn_20",
+    "name": "VN20",
+    "nation": "china",
+    "rank": 7,
+    "br": {
+      "ab": 11.3,
+      "rb": 11.3,
+      "sb": 11.3
+    },
+    "vehicleClass": "light_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "cn_vn_20",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/cn_vn_20.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/cn_vn_20"
   },
   {
     "id": "f-5e_aidc",
@@ -12667,6 +12769,27 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/mirage_2000_5f"
   },
   {
+    "id": "mirage_2000_9ead_uae",
+    "name": "▄Mirage 2000-9EAD",
+    "nation": "france",
+    "rank": 8,
+    "br": {
+      "ab": 14,
+      "rb": 14.3,
+      "sb": 14.3,
+      "rbGround": 13.7
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "mirage_2000_9ead_uae",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mirage_2000_9ead_uae.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/mirage_2000_9ead_uae"
+  },
+  {
     "id": "f_16am_block_15_mlu_belgium",
     "name": "▄F-16AM",
     "nation": "france",
@@ -13257,6 +13380,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/fr_jaguar_ebrc.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/fr_jaguar_ebrc"
+  },
+  {
+    "id": "fr_vbci_philoctetes",
+    "name": "VBCI/T40",
+    "nation": "france",
+    "rank": 7,
+    "br": {
+      "ab": 11.3,
+      "rb": 11.3,
+      "sb": 11.3
+    },
+    "vehicleClass": "light_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "fr_vbci_philoctetes",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/fr_vbci_philoctetes.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/fr_vbci_philoctetes"
   },
   {
     "id": "f-104g_belgium",
@@ -16864,6 +17007,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/fr_destroyer_desaix_class_kleber"
   },
   {
+    "id": "fr_destroyer_jurien_de_la_graviere_class_duchaffault",
+    "name": "Duchaffault",
+    "nation": "france",
+    "rank": 2,
+    "br": {
+      "ab": 4.3,
+      "rb": 4.3,
+      "sb": 4.3
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "fr_destroyer_jurien_de_la_graviere_class_duchaffault",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/fr_destroyer_jurien_de_la_graviere_class_duchaffault.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/fr_destroyer_jurien_de_la_graviere_class_duchaffault"
+  },
+  {
     "id": "fr_amx_13_chaffee",
     "name": "AMX-13-M24",
     "nation": "france",
@@ -17304,6 +17467,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/ms_410c1.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/ms_410c1"
+  },
+  {
+    "id": "r_38_belgium",
+    "name": "▄R-38",
+    "nation": "france",
+    "rank": 2,
+    "br": {
+      "ab": 2.3,
+      "rb": 2.3,
+      "sb": 2.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "r_38_belgium",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/r_38_belgium.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/r_38_belgium"
   },
   {
     "id": "potez_630",
@@ -18246,26 +18429,6 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/fr_vtb13"
   },
   {
-    "id": "spad_13",
-    "name": "SPAD S.XIII",
-    "nation": "france",
-    "rank": 1,
-    "br": {
-      "ab": 1,
-      "rb": 1,
-      "sb": 1
-    },
-    "vehicleClass": "fighter",
-    "branch": "aviation",
-    "imageFolder": "aircrafts",
-    "imageId": "spad_13",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/spad_13.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/spad_13"
-  },
-  {
     "id": "v_156_f",
     "name": "V-156-F",
     "nation": "france",
@@ -18728,6 +18891,27 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/f-4f_kws_lv"
   },
   {
+    "id": "f_4f_kws_lv_wtd61",
+    "name": "◄F-4F KWS LV WTD61",
+    "nation": "germany",
+    "rank": 8,
+    "br": {
+      "ab": 13.3,
+      "rb": 13.3,
+      "sb": 13.3,
+      "rbGround": 12.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "f_4f_kws_lv_wtd61",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/f_4f_kws_lv_wtd61.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/f_4f_kws_lv_wtd61"
+  },
+  {
     "id": "germ_iris_slm_fcs",
     "name": "IRIS-T SLM (TADS)",
     "nation": "germany",
@@ -18910,27 +19094,6 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/fa_18c_switzerland"
   },
   {
-    "id": "mig_29_9_12_germany",
-    "name": "◊MiG-29 (9-12A)",
-    "nation": "germany",
-    "rank": 8,
-    "br": {
-      "ab": 12.7,
-      "rb": 12.7,
-      "sb": 12.3,
-      "rbGround": 11.7
-    },
-    "vehicleClass": "fighter",
-    "branch": "aviation",
-    "imageFolder": "aircrafts",
-    "imageId": "mig_29_9_12_germany",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12_germany.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12_germany"
-  },
-  {
     "id": "germ_leopard_2a5_yt_cup_2019",
     "name": "Leopard 2A5",
     "nation": "germany",
@@ -19010,6 +19173,27 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/tornado_ids_de_assta3_sle.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/tornado_ids_de_assta3_sle"
+  },
+  {
+    "id": "mig_29_9_12_germany",
+    "name": "◊MiG-29 (9-12A)",
+    "nation": "germany",
+    "rank": 8,
+    "br": {
+      "ab": 12.3,
+      "rb": 12.3,
+      "sb": 12,
+      "rbGround": 11.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "mig_29_9_12_germany",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12_germany.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12_germany"
   },
   {
     "id": "germ_flarakrad",
@@ -20597,26 +20781,6 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/f-84f_germany"
   },
   {
-    "id": "germ_mkpz_m48a2ga2",
-    "name": "M48A2 G A2",
-    "nation": "germany",
-    "rank": 6,
-    "br": {
-      "ab": 8.3,
-      "rb": 8.3,
-      "sb": 8.3
-    },
-    "vehicleClass": "medium_tank",
-    "branch": "army",
-    "imageFolder": "tanks",
-    "imageId": "germ_mkpz_m48a2ga2",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/germ_mkpz_m48a2ga2.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/germ_mkpz_m48a2ga2"
-  },
-  {
     "id": "germ_raketenjagdpanzer_2_hot",
     "name": "RakJPz 2 (HOT)",
     "nation": "germany",
@@ -20937,6 +21101,46 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig-15bis_nr23_german.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/mig-15bis_nr23_german"
+  },
+  {
+    "id": "germ_mkpz_m48a2ga2",
+    "name": "M48A2 G A2",
+    "nation": "germany",
+    "rank": 5,
+    "br": {
+      "ab": 8.3,
+      "rb": 8.3,
+      "sb": 8.3
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "germ_mkpz_m48a2ga2",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/germ_mkpz_m48a2ga2.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_mkpz_m48a2ga2"
+  },
+  {
+    "id": "germ_leopard_1a3",
+    "name": "Leopard A3A1",
+    "nation": "germany",
+    "rank": 5,
+    "br": {
+      "ab": 8.3,
+      "rb": 8.3,
+      "sb": 8.3
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "germ_leopard_1a3",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/germ_leopard_1a3.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_leopard_1a3"
   },
   {
     "id": "me-163b",
@@ -21858,6 +22062,26 @@
     "isEvent": true,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_type143_bussard.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/germ_type143_bussard"
+  },
+  {
+    "id": "germ_type148_marder",
+    "name": "Marder",
+    "nation": "germany",
+    "rank": 5,
+    "br": {
+      "ab": 3.7,
+      "rb": 3.7,
+      "sb": 3.7
+    },
+    "vehicleClass": "coastal",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "germ_type148_marder",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_type148_marder.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_type148_marder"
   },
   {
     "id": "germ_ru251",
@@ -30652,48 +30876,6 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/m_346fa"
   },
   {
-    "id": "mig_29_9_12_sniper",
-    "name": "MiG-29 Sniper",
-    "nation": "italy",
-    "rank": 8,
-    "br": {
-      "ab": 12.7,
-      "rb": 12.7,
-      "sb": 12.3,
-      "rbGround": 11.7
-    },
-    "vehicleClass": "fighter",
-    "branch": "aviation",
-    "imageFolder": "aircrafts",
-    "imageId": "mig_29_9_12_sniper",
-    "isPremium": true,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12_sniper.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12_sniper"
-  },
-  {
-    "id": "mig_29_9_12b_hungary",
-    "name": "◔MiG-29 (9-12B)",
-    "nation": "italy",
-    "rank": 8,
-    "br": {
-      "ab": 12.7,
-      "rb": 12.7,
-      "sb": 12.3,
-      "rbGround": 11.7
-    },
-    "vehicleClass": "fighter",
-    "branch": "aviation",
-    "imageFolder": "aircrafts",
-    "imageId": "mig_29_9_12b_hungary",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12b_hungary.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12b_hungary"
-  },
-  {
     "id": "it_ariete_amv_pt1",
     "name": "Ariete AMV",
     "nation": "italy",
@@ -30732,6 +30914,68 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/it_centauro_2.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/it_centauro_2"
+  },
+  {
+    "id": "mig_29_9_12_sniper",
+    "name": "MiG-29 Sniper",
+    "nation": "italy",
+    "rank": 8,
+    "br": {
+      "ab": 12.3,
+      "rb": 12.3,
+      "sb": 12,
+      "rbGround": 11.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "mig_29_9_12_sniper",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12_sniper.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12_sniper"
+  },
+  {
+    "id": "mig_29_9_12b_hungary",
+    "name": "◔MiG-29 (9-12B)",
+    "nation": "italy",
+    "rank": 8,
+    "br": {
+      "ab": 12.3,
+      "rb": 12.3,
+      "sb": 12,
+      "rbGround": 11.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "mig_29_9_12b_hungary",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12b_hungary.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12b_hungary"
+  },
+  {
+    "id": "it_c1_ariete_hitfact_mk2",
+    "name": "C1 Hitfact Mk.2",
+    "nation": "italy",
+    "rank": 8,
+    "br": {
+      "ab": 12.3,
+      "rb": 12.3,
+      "sb": 12.3
+    },
+    "vehicleClass": "light_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "it_c1_ariete_hitfact_mk2",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/it_c1_ariete_hitfact_mk2.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/it_c1_ariete_hitfact_mk2"
   },
   {
     "id": "aw_249_pre_serie",
@@ -36546,6 +36790,27 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/f_16a_block_15_ocu_thailand"
   },
   {
+    "id": "f_16bm_indonesia",
+    "name": "F 16bm Indonesia",
+    "nation": "japan",
+    "rank": 8,
+    "br": {
+      "ab": 13.7,
+      "rb": 13.7,
+      "sb": 13.7,
+      "rbGround": 13.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "f_16bm_indonesia",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/f_16bm_indonesia.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/f_16bm_indonesia"
+  },
+  {
     "id": "saab_jas39c_thailand",
     "name": "▄JAS39C",
     "nation": "japan",
@@ -37136,6 +37401,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/av_8s_late_thailand.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/av_8s_late_thailand"
+  },
+  {
+    "id": "jp_mmpm",
+    "name": "Mmpm",
+    "nation": "japan",
+    "rank": 7,
+    "br": {
+      "ab": 11,
+      "rb": 11,
+      "sb": 11
+    },
+    "vehicleClass": "light_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "jp_mmpm",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/jp_mmpm.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/jp_mmpm"
   },
   {
     "id": "f-5a_thailand",
@@ -39595,6 +39880,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/jp_cruiser_oyodo.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/jp_cruiser_oyodo"
+  },
+  {
+    "id": "jp_destroyer_akizuki1959",
+    "name": "JDS Akizuki",
+    "nation": "japan",
+    "rank": 4,
+    "br": {
+      "ab": 5.3,
+      "rb": 5.3,
+      "sb": 5.3
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "jp_destroyer_akizuki1959",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/jp_destroyer_akizuki1959.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/jp_destroyer_akizuki1959"
   },
   {
     "id": "b_33_indonesia",
@@ -46590,6 +46895,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/saab_b17bs"
   },
   {
+    "id": "sw_aero_mr_vp",
+    "name": "MR-VP",
+    "nation": "sweden",
+    "rank": 1,
+    "br": {
+      "ab": 1,
+      "rb": 1,
+      "sb": 1
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "sw_aero_mr_vp",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/sw_aero_mr_vp.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/sw_aero_mr_vp"
+  },
+  {
     "id": "sw_strv_m38",
     "name": "Strv m/38",
     "nation": "sweden",
@@ -47364,6 +47689,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/us_hstv_l.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/us_hstv_l"
+  },
+  {
+    "id": "us_himag",
+    "name": "HIMAG",
+    "nation": "usa",
+    "rank": 7,
+    "br": {
+      "ab": 12.7,
+      "rb": 12.7,
+      "sb": 12.7
+    },
+    "vehicleClass": "light_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "us_himag",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/us_himag.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_himag"
   },
   {
     "id": "us_rdf_lt",
@@ -49537,6 +49882,26 @@
     "isEvent": true,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/us_efv_p1.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/us_efv_p1"
+  },
+  {
+    "id": "us_m1134",
+    "name": "M1134",
+    "nation": "usa",
+    "rank": 6,
+    "br": {
+      "ab": 9,
+      "rb": 9,
+      "sb": 9
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_m1134",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_m1134.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_m1134"
   },
   {
     "id": "b_52h",
@@ -52292,6 +52657,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/us_cruiser_northampton_class"
   },
   {
+    "id": "us_cruiser_juneau_class",
+    "name": "USS Juneau",
+    "nation": "usa",
+    "rank": 4,
+    "br": {
+      "ab": 5.7,
+      "rb": 5.7,
+      "sb": 5.7
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_cruiser_juneau_class",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_cruiser_juneau_class.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_cruiser_juneau_class"
+  },
+  {
     "id": "us_m1_carbine",
     "name": "M1 Carbine",
     "nation": "usa",
@@ -52755,6 +53140,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_admirable_class.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/us_admirable_class"
+  },
+  {
+    "id": "us_mark6",
+    "name": "Mark VI",
+    "nation": "usa",
+    "rank": 4,
+    "br": {
+      "ab": 3.7,
+      "rb": 3.7,
+      "sb": 3.7
+    },
+    "vehicleClass": "coastal",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_mark6",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_mark6.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_mark6"
   },
   {
     "id": "us_ashville_class",
@@ -53778,6 +54183,26 @@
     "isEvent": true,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_t55e1.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/us_t55e1"
+  },
+  {
+    "id": "us_sub_cachalot",
+    "name": "USS Cachalot",
+    "nation": "usa",
+    "rank": 3,
+    "br": {
+      "ab": 4.3,
+      "rb": 4.3,
+      "sb": 4.3
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_sub_cachalot",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_sub_cachalot.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_sub_cachalot"
   },
   {
     "id": "p-51d-5",
@@ -55603,6 +56028,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/f4f-3"
   },
   {
+    "id": "p_35a",
+    "name": "P-35A",
+    "nation": "usa",
+    "rank": 2,
+    "br": {
+      "ab": 2.3,
+      "rb": 2.3,
+      "sb": 2
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "p_35a",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/p_35a.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/p_35a"
+  },
+  {
     "id": "us_lvt_4_zis_2",
     "name": "▃LVT(A)(4) (ZIS-2)",
     "nation": "usa",
@@ -57009,6 +57454,27 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/mig_29kr_9_41r"
   },
   {
+    "id": "mig_29m2_egypt",
+    "name": "▄MiG-29M2",
+    "nation": "ussr",
+    "rank": 8,
+    "br": {
+      "ab": 14,
+      "rb": 14,
+      "sb": 14,
+      "rbGround": 13.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "mig_29m2_egypt",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29m2_egypt.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29m2_egypt"
+  },
+  {
     "id": "su_27sm",
     "name": "Su-27SM",
     "nation": "ussr",
@@ -57215,27 +57681,6 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/ussr_t_90m_2020"
   },
   {
-    "id": "mig_29_9_12",
-    "name": "MiG-29 (9-12)",
-    "nation": "ussr",
-    "rank": 8,
-    "br": {
-      "ab": 12.7,
-      "rb": 12.7,
-      "sb": 12.3,
-      "rbGround": 11.7
-    },
-    "vehicleClass": "fighter",
-    "branch": "aviation",
-    "imageFolder": "aircrafts",
-    "imageId": "mig_29_9_12",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12"
-  },
-  {
     "id": "mig_29smt_9_19_missile_test",
     "name": "MiG-29SMT (9-19)",
     "nation": "ussr",
@@ -57315,6 +57760,27 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_buk_m3_launcher.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/ussr_buk_m3_launcher"
+  },
+  {
+    "id": "mig_29_9_12",
+    "name": "MiG-29 (9-12)",
+    "nation": "ussr",
+    "rank": 8,
+    "br": {
+      "ab": 12.3,
+      "rb": 12.3,
+      "sb": 12,
+      "rbGround": 11.3
+    },
+    "vehicleClass": "fighter",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "mig_29_9_12",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mig_29_9_12.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/mig_29_9_12"
   },
   {
     "id": "ussr_pantsyr_s1",
@@ -57415,6 +57881,27 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_pkp_pecheneg.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/ussr_pkp_pecheneg"
+  },
+  {
+    "id": "su_22m4_iriaf",
+    "name": "▄Su-22M4",
+    "nation": "ussr",
+    "rank": 8,
+    "br": {
+      "ab": 11.3,
+      "rb": 11,
+      "sb": 11,
+      "rbGround": 11.7
+    },
+    "vehicleClass": "strike_aircraft",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "su_22m4_iriaf",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/su_22m4_iriaf.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/su_22m4_iriaf"
   },
   {
     "id": "su_25sm3",
@@ -58795,6 +59282,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/mi_24p.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/mi_24p"
+  },
+  {
+    "id": "ussr_pkm",
+    "name": "Pkm",
+    "nation": "ussr",
+    "rank": 6,
+    "br": {
+      "ab": 10,
+      "rb": 10,
+      "sb": 10
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "ussr_pkm",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_pkm.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/ussr_pkm"
   },
   {
     "id": "su_15tm",
@@ -65960,6 +66467,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/ussr_pr_1204"
   },
   {
+    "id": "ussr_tk_1003",
+    "name": "TK-1003",
+    "nation": "ussr",
+    "rank": 2,
+    "br": {
+      "ab": 2.3,
+      "rb": 2.3,
+      "sb": 2.3
+    },
+    "vehicleClass": "coastal",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "ussr_tk_1003",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/ussr_tk_1003.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/ussr_tk_1003"
+  },
+  {
     "id": "lagg-3-11",
     "name": "LaGG-3-11",
     "nation": "ussr",
@@ -67520,6 +68047,46 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_t_26_1940_1st_gvtbr.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/ussr_t_26_1940_1st_GvTBr"
+  },
+  {
+    "id": "ussr_aero_nkl_26",
+    "name": "NKL-26",
+    "nation": "ussr",
+    "rank": 1,
+    "br": {
+      "ab": 1,
+      "rb": 1,
+      "sb": 1
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "ussr_aero_nkl_26",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_aero_nkl_26.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/ussr_aero_nkl_26"
+  },
+  {
+    "id": "ussr_aero_nkl_26_42",
+    "name": "NKL-26-42",
+    "nation": "ussr",
+    "rank": 1,
+    "br": {
+      "ab": 1,
+      "rb": 1,
+      "sb": 1
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "ussr_aero_nkl_26_42",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_aero_nkl_26_42.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/ussr_aero_nkl_26_42"
   },
   {
     "id": "ussr_su_5_1",

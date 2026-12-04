@@ -4,11 +4,11 @@
     "title": "Planned Battle Rating Changes & Top-Tier Decompression Wave",
     "date": "2026-12-04",
     "forumUrl": "https://forum.warthunder.com/c/official-news-and-information",
-    "verifiedVehiclesCount": 3361,
+    "verifiedVehiclesCount": 3389,
     "totalChangesCount": 34,
     "buffsCount": 8,
     "nerfsCount": 22,
-    "syncedAt": "2026-12-04T07:32:03.644Z"
+    "syncedAt": "2026-12-04T20:19:56.301Z"
   },
   "changes": [
     {
@@ -55,13 +55,13 @@
           ]
         },
         "newThreatsAddedAbove": {
-          "count": 18,
+          "count": 21,
           "examples": [
             "▄AF/A-18A Late",
+            "▄MiG-29K",
             "J-10A",
             "J-11B",
-            "◌F/A-18C Late",
-            "Baz Meshupar"
+            "J-15"
           ]
         },
         "easyTargetsLostBelow": {
@@ -105,7 +105,7 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 24,
-        "threatAddedCount": 18,
+        "threatAddedCount": 21,
         "preyLostCount": 44,
         "preyGainedCount": 1
       }
@@ -153,13 +153,13 @@
           ]
         },
         "newThreatsAddedAbove": {
-          "count": 18,
+          "count": 21,
           "examples": [
             "▄AF/A-18A Late",
+            "▄MiG-29K",
             "J-10A",
             "J-11B",
-            "◌F/A-18C Late",
-            "Baz Meshupar"
+            "J-15"
           ]
         },
         "easyTargetsLostBelow": {
@@ -203,7 +203,7 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 24,
-        "threatAddedCount": 18,
+        "threatAddedCount": 21,
         "preyLostCount": 44,
         "preyGainedCount": 1
       }
@@ -248,7 +248,7 @@
           ]
         },
         "newThreatsAddedAbove": {
-          "count": 21,
+          "count": 22,
           "examples": [
             "▄JAS39C",
             "F-16A MLU",
@@ -258,7 +258,7 @@
           ]
         },
         "easyTargetsLostBelow": {
-          "count": 44,
+          "count": 46,
           "examples": [
             "Jaguar IS",
             "Harrier T.10",
@@ -296,8 +296,8 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 24,
-        "threatAddedCount": 21,
-        "preyLostCount": 44,
+        "threatAddedCount": 22,
+        "preyLostCount": 46,
         "preyGainedCount": 0
       }
     },
@@ -341,7 +341,7 @@
           ]
         },
         "newThreatsAddedAbove": {
-          "count": 21,
+          "count": 22,
           "examples": [
             "▄JAS39C",
             "F-16A MLU",
@@ -351,7 +351,7 @@
           ]
         },
         "easyTargetsLostBelow": {
-          "count": 44,
+          "count": 46,
           "examples": [
             "Jaguar IS",
             "Harrier T.10",
@@ -389,8 +389,8 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 24,
-        "threatAddedCount": 21,
-        "preyLostCount": 44,
+        "threatAddedCount": 22,
+        "preyLostCount": 46,
         "preyGainedCount": 0
       }
     },
@@ -434,7 +434,7 @@
           ]
         },
         "newThreatsAddedAbove": {
-          "count": 21,
+          "count": 22,
           "examples": [
             "▄JAS39C",
             "F-16A MLU",
@@ -444,7 +444,7 @@
           ]
         },
         "easyTargetsLostBelow": {
-          "count": 44,
+          "count": 46,
           "examples": [
             "Jaguar IS",
             "Harrier T.10",
@@ -482,8 +482,8 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 24,
-        "threatAddedCount": 21,
-        "preyLostCount": 44,
+        "threatAddedCount": 22,
+        "preyLostCount": 46,
         "preyGainedCount": 0
       }
     },
@@ -1171,7 +1171,7 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 86,
+          "count": 83,
           "examples": [
             "Sea Harrier FA 2",
             "Challenger 2E",
@@ -1229,7 +1229,7 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 86,
+        "threatAddedCount": 83,
         "preyLostCount": 132,
         "preyGainedCount": 0
       }
@@ -1271,7 +1271,7 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 46,
+          "count": 43,
           "examples": [
             "CF-188A",
             "JAS39C",
@@ -1329,7 +1329,7 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 46,
+        "threatAddedCount": 43,
         "preyLostCount": 62,
         "preyGainedCount": 0
       }
@@ -1371,7 +1371,7 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 81,
+          "count": 82,
           "examples": [
             "Tornado F.3 Late",
             "Sky Sabre (TEL)",
@@ -1381,7 +1381,7 @@
           ]
         },
         "easyTargetsLostBelow": {
-          "count": 133,
+          "count": 135,
           "examples": [
             "Sea Harrier FRS.1",
             "Vickers Mk.7",
@@ -1429,8 +1429,8 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 81,
-        "preyLostCount": 133,
+        "threatAddedCount": 82,
+        "preyLostCount": 135,
         "preyGainedCount": 0
       }
     },
@@ -1743,13 +1743,13 @@
           "examples": []
         },
         "newEasyTargetsBelow": {
-          "count": 86,
+          "count": 87,
           "examples": [
             "HMS Prince of Wales",
             "HMS Duke of York",
+            "HMS King George V",
             "Sea Hawk FGA.6",
-            "Meteor F Mk 4 G.41G",
-            "Meteor F Mk 8 G.41K"
+            "Meteor F Mk 4 G.41G"
           ]
         },
         "summary": "Battle rating lowered from 9.3 to 9.0, immediately improving matchmaker positioning."
@@ -1774,7 +1774,7 @@
         "threatEscapedCount": 62,
         "threatAddedCount": 0,
         "preyLostCount": 0,
-        "preyGainedCount": 86
+        "preyGainedCount": 87
       }
     },
     {
@@ -1825,13 +1825,13 @@
           "examples": []
         },
         "newEasyTargetsBelow": {
-          "count": 86,
+          "count": 87,
           "examples": [
             "HMS Prince of Wales",
             "HMS Duke of York",
+            "HMS King George V",
             "Sea Hawk FGA.6",
-            "Meteor F Mk 4 G.41G",
-            "Meteor F Mk 8 G.41K"
+            "Meteor F Mk 4 G.41G"
           ]
         },
         "summary": "Battle rating lowered from 9.3 to 9.0, immediately improving matchmaker positioning."
@@ -1856,7 +1856,7 @@
         "threatEscapedCount": 62,
         "threatAddedCount": 0,
         "preyLostCount": 0,
-        "preyGainedCount": 86
+        "preyGainedCount": 87
       }
     },
     {
@@ -1982,13 +1982,13 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 23,
+          "count": 27,
           "examples": [
             "▄AF/A-18A Late",
+            "▄MiG-29K",
             "Mirage 2000-5Ei",
             "J-10A",
-            "J-11B",
-            "Mirage 2000-5F"
+            "J-11B"
           ]
         },
         "easyTargetsLostBelow": {
@@ -2005,7 +2005,7 @@
           "count": 0,
           "examples": []
         },
-        "summary": "Pushed up to 13.3 and exposed to 23 new higher-tier threats while losing 93 downtier targets."
+        "summary": "Pushed up to 13.3 and exposed to 27 new higher-tier threats while losing 93 downtier targets."
       },
       "telemetry": {
         "winRateBefore": 52.8,
@@ -2018,14 +2018,14 @@
         "telemetrySource": "StatShark / Community Post-Patch Telemetry"
       },
       "community": {
-        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 23+ new higher-tier counters into its matchmaker spread.",
+        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 27+ new higher-tier counters into its matchmaker spread.",
         "communityTags": [
           "📈 StatShark Telemetry",
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 23,
+        "threatAddedCount": 27,
         "preyLostCount": 93,
         "preyGainedCount": 0
       }
@@ -2064,13 +2064,13 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 23,
+          "count": 27,
           "examples": [
             "▄AF/A-18A Late",
+            "▄MiG-29K",
             "Mirage 2000-5Ei",
             "J-10A",
-            "J-11B",
-            "Mirage 2000-5F"
+            "J-11B"
           ]
         },
         "easyTargetsLostBelow": {
@@ -2087,7 +2087,7 @@
           "count": 0,
           "examples": []
         },
-        "summary": "Pushed up to 13.3 and exposed to 23 new higher-tier threats while losing 93 downtier targets."
+        "summary": "Pushed up to 13.3 and exposed to 27 new higher-tier threats while losing 93 downtier targets."
       },
       "telemetry": {
         "winRateBefore": 52.8,
@@ -2100,14 +2100,14 @@
         "telemetrySource": "StatShark / Community Post-Patch Telemetry"
       },
       "community": {
-        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 23+ new higher-tier counters into its matchmaker spread.",
+        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 27+ new higher-tier counters into its matchmaker spread.",
         "communityTags": [
           "📈 StatShark Telemetry",
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 23,
+        "threatAddedCount": 27,
         "preyLostCount": 93,
         "preyGainedCount": 0
       }
@@ -2146,13 +2146,13 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 23,
+          "count": 27,
           "examples": [
             "▄AF/A-18A Late",
+            "▄MiG-29K",
             "Mirage 2000-5Ei",
             "J-10A",
-            "J-11B",
-            "Mirage 2000-5F"
+            "J-11B"
           ]
         },
         "easyTargetsLostBelow": {
@@ -2169,7 +2169,7 @@
           "count": 0,
           "examples": []
         },
-        "summary": "Pushed up to 13.3 and exposed to 23 new higher-tier threats while losing 93 downtier targets."
+        "summary": "Pushed up to 13.3 and exposed to 27 new higher-tier threats while losing 93 downtier targets."
       },
       "telemetry": {
         "winRateBefore": 52.8,
@@ -2182,14 +2182,14 @@
         "telemetrySource": "StatShark / Community Post-Patch Telemetry"
       },
       "community": {
-        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 23+ new higher-tier counters into its matchmaker spread.",
+        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 27+ new higher-tier counters into its matchmaker spread.",
         "communityTags": [
           "📈 StatShark Telemetry",
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 23,
+        "threatAddedCount": 27,
         "preyLostCount": 93,
         "preyGainedCount": 0
       }
@@ -2228,13 +2228,13 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 23,
+          "count": 27,
           "examples": [
             "▄AF/A-18A Late",
+            "▄MiG-29K",
             "Mirage 2000-5Ei",
             "J-10A",
-            "J-11B",
-            "Mirage 2000-5F"
+            "J-11B"
           ]
         },
         "easyTargetsLostBelow": {
@@ -2251,7 +2251,7 @@
           "count": 0,
           "examples": []
         },
-        "summary": "Pushed up to 13.3 and exposed to 23 new higher-tier threats while losing 93 downtier targets."
+        "summary": "Pushed up to 13.3 and exposed to 27 new higher-tier threats while losing 93 downtier targets."
       },
       "telemetry": {
         "winRateBefore": 52.8,
@@ -2264,14 +2264,14 @@
         "telemetrySource": "StatShark / Community Post-Patch Telemetry"
       },
       "community": {
-        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 23+ new higher-tier counters into its matchmaker spread.",
+        "consensusVerdict": "Compressed upwards: Uprated to 13.3, introducing 27+ new higher-tier counters into its matchmaker spread.",
         "communityTags": [
           "📈 StatShark Telemetry",
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 23,
+        "threatAddedCount": 27,
         "preyLostCount": 93,
         "preyGainedCount": 0
       }
@@ -2458,7 +2458,7 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 43,
+          "count": 44,
           "examples": [
             "Tornado F.3 Late",
             "Sky Sabre (TEL)",
@@ -2468,7 +2468,7 @@
           ]
         },
         "easyTargetsLostBelow": {
-          "count": 64,
+          "count": 66,
           "examples": [
             "Sea Harrier FRS.1",
             "Vickers Mk.7",
@@ -2481,7 +2481,7 @@
           "count": 0,
           "examples": []
         },
-        "summary": "Pushed up to 12.3 and exposed to 43 new higher-tier threats while losing 64 downtier targets."
+        "summary": "Pushed up to 12.3 and exposed to 44 new higher-tier threats while losing 66 downtier targets."
       },
       "telemetry": {
         "winRateBefore": 52.8,
@@ -2494,15 +2494,15 @@
         "telemetrySource": "StatShark / Community Post-Patch Telemetry"
       },
       "community": {
-        "consensusVerdict": "Compressed upwards: Uprated to 12.3, introducing 43+ new higher-tier counters into its matchmaker spread.",
+        "consensusVerdict": "Compressed upwards: Uprated to 12.3, introducing 44+ new higher-tier counters into its matchmaker spread.",
         "communityTags": [
           "📈 StatShark Telemetry",
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 43,
-        "preyLostCount": 64,
+        "threatAddedCount": 44,
+        "preyLostCount": 66,
         "preyGainedCount": 0
       }
     },
@@ -2522,7 +2522,7 @@
       "impactScore": 60,
       "impactReasons": [
         "1 discrete step shift (-0.3)",
-        "61 top threats moved out of reach"
+        "62 top threats moved out of reach"
       ],
       "isPremium": false,
       "isSquadron": false,
@@ -2535,7 +2535,7 @@
         "categoryLabel": "Direct Winner (Buffed)",
         "categoryColor": "#22C55E",
         "threatsEscapedAbove": {
-          "count": 61,
+          "count": 62,
           "examples": [
             "Stormer AD",
             "Hunter F.6",
@@ -2581,7 +2581,7 @@
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
-        "threatEscapedCount": 61,
+        "threatEscapedCount": 62,
         "threatAddedCount": 0,
         "preyLostCount": 0,
         "preyGainedCount": 90
@@ -2603,7 +2603,7 @@
       "impactScore": 60,
       "impactReasons": [
         "1 discrete step shift (-0.3)",
-        "61 top threats moved out of reach"
+        "62 top threats moved out of reach"
       ],
       "isPremium": false,
       "isSquadron": false,
@@ -2616,7 +2616,7 @@
         "categoryLabel": "Direct Winner (Buffed)",
         "categoryColor": "#22C55E",
         "threatsEscapedAbove": {
-          "count": 61,
+          "count": 62,
           "examples": [
             "Stormer AD",
             "Hunter F.6",
@@ -2662,7 +2662,7 @@
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
-        "threatEscapedCount": 61,
+        "threatEscapedCount": 62,
         "threatAddedCount": 0,
         "preyLostCount": 0,
         "preyGainedCount": 90
@@ -2684,7 +2684,7 @@
       "impactScore": 60,
       "impactReasons": [
         "1 discrete step shift (-0.3)",
-        "61 top threats moved out of reach"
+        "62 top threats moved out of reach"
       ],
       "isPremium": false,
       "isSquadron": false,
@@ -2697,7 +2697,7 @@
         "categoryLabel": "Direct Winner (Buffed)",
         "categoryColor": "#22C55E",
         "threatsEscapedAbove": {
-          "count": 61,
+          "count": 62,
           "examples": [
             "Stormer AD",
             "Hunter F.6",
@@ -2743,7 +2743,7 @@
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
-        "threatEscapedCount": 61,
+        "threatEscapedCount": 62,
         "threatAddedCount": 0,
         "preyLostCount": 0,
         "preyGainedCount": 90
@@ -2765,7 +2765,7 @@
       "impactScore": 60,
       "impactReasons": [
         "1 discrete step shift (-0.3)",
-        "45 top threats moved out of reach",
+        "47 top threats moved out of reach",
         "High-population vehicle — immediate matchmaker impact"
       ],
       "isPremium": true,
@@ -2779,7 +2779,7 @@
         "categoryLabel": "Direct Winner (Buffed)",
         "categoryColor": "#22C55E",
         "threatsEscapedAbove": {
-          "count": 45,
+          "count": 47,
           "examples": [
             "Jaguar IS",
             "Harrier T.10",
@@ -2797,7 +2797,7 @@
           "examples": []
         },
         "newEasyTargetsBelow": {
-          "count": 88,
+          "count": 89,
           "examples": [
             "Rooikat Mk.1D",
             "Badger",
@@ -2832,10 +2832,10 @@
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
-        "threatEscapedCount": 45,
+        "threatEscapedCount": 47,
         "threatAddedCount": 0,
         "preyLostCount": 0,
-        "preyGainedCount": 88
+        "preyGainedCount": 89
       }
     },
     {
@@ -2946,7 +2946,7 @@
       "impactScore": 60,
       "impactReasons": [
         "1 discrete step shift (-0.3)",
-        "43 top threats moved out of reach",
+        "48 top threats moved out of reach",
         "Top-tier meta vehicle (Rank 7)"
       ],
       "isPremium": false,
@@ -2960,7 +2960,7 @@
         "categoryLabel": "Direct Winner (Buffed)",
         "categoryColor": "#22C55E",
         "threatsEscapedAbove": {
-          "count": 43,
+          "count": 48,
           "examples": [
             "▄F/A-18A",
             "▄MiG-21 Bison",
@@ -2978,7 +2978,7 @@
           "examples": []
         },
         "newEasyTargetsBelow": {
-          "count": 61,
+          "count": 62,
           "examples": [
             "Stormer AD",
             "Hunter F.6",
@@ -3016,10 +3016,10 @@
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
-        "threatEscapedCount": 43,
+        "threatEscapedCount": 48,
         "threatAddedCount": 0,
         "preyLostCount": 0,
-        "preyGainedCount": 61
+        "preyGainedCount": 62
       }
     }
   ]
