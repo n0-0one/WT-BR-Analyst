@@ -2084,7 +2084,7 @@
     "imageId": "uk_battleship_king_georg_v",
     "isPremium": true,
     "isSquadron": false,
-    "isEvent": false,
+    "isEvent": true,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/uk_battleship_king_georg_v.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/uk_battleship_king_georg_v"
   },
@@ -17484,7 +17484,7 @@
     "imageId": "r_38_belgium",
     "isPremium": true,
     "isSquadron": false,
-    "isEvent": false,
+    "isEvent": true,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/r_38_belgium.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/r_38_belgium"
   },
@@ -37404,7 +37404,7 @@
   },
   {
     "id": "jp_mmpm",
-    "name": "Mmpm",
+    "name": "MMPM",
     "nation": "japan",
     "rank": 7,
     "br": {
@@ -47706,7 +47706,7 @@
     "imageId": "us_himag",
     "isPremium": true,
     "isSquadron": false,
-    "isEvent": false,
+    "isEvent": true,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/us_himag.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/us_himag"
   },
@@ -57558,6 +57558,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/ussr_t_80bvm"
   },
   {
+    "id": "ussr_t_80bv_rm",
+    "name": "T-80BV-RM",
+    "nation": "ussr",
+    "rank": 8,
+    "br": {
+      "ab": 13.3,
+      "rb": 13.3,
+      "sb": 13.3
+    },
+    "vehicleClass": "medium_tank",
+    "branch": "army",
+    "imageFolder": "tanks",
+    "imageId": "ussr_t_80bv_rm",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_t_80bv_rm.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/ussr_t_80bv_rm"
+  },
+  {
     "id": "ussr_t_90m_arena_m",
     "name": "T-90M (Arena-M)",
     "nation": "ussr",
@@ -57881,27 +57901,6 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_pkp_pecheneg.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/ussr_pkp_pecheneg"
-  },
-  {
-    "id": "su_22m4_iriaf",
-    "name": "▄Su-22M4",
-    "nation": "ussr",
-    "rank": 8,
-    "br": {
-      "ab": 11.3,
-      "rb": 11,
-      "sb": 11,
-      "rbGround": 11.7
-    },
-    "vehicleClass": "strike_aircraft",
-    "branch": "aviation",
-    "imageFolder": "aircrafts",
-    "imageId": "su_22m4_iriaf",
-    "isPremium": true,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/su_22m4_iriaf.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/su_22m4_iriaf"
   },
   {
     "id": "su_25sm3",
@@ -58470,6 +58469,27 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/su_17m4.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/su_17m4"
+  },
+  {
+    "id": "su_22m4_iriaf",
+    "name": "▄Su-22M4",
+    "nation": "ussr",
+    "rank": 7,
+    "br": {
+      "ab": 11.3,
+      "rb": 11,
+      "sb": 11,
+      "rbGround": 11.7
+    },
+    "vehicleClass": "strike_aircraft",
+    "branch": "aviation",
+    "imageFolder": "aircrafts",
+    "imageId": "su_22m4_iriaf",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": true,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/aircrafts/su_22m4_iriaf.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/su_22m4_iriaf"
   },
   {
     "id": "su_25_558arz",

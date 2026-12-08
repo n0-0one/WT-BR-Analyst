@@ -2,13 +2,13 @@
   "metadata": {
     "id": "latest-patch",
     "title": "Planned Battle Rating Changes & Top-Tier Decompression Wave",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "forumUrl": "https://forum.warthunder.com/c/official-news-and-information",
-    "verifiedVehiclesCount": 3389,
+    "verifiedVehiclesCount": 3390,
     "totalChangesCount": 34,
     "buffsCount": 8,
     "nerfsCount": 22,
-    "syncedAt": "2026-12-07T06:34:42.701Z"
+    "syncedAt": "2026-12-08T01:17:54.083Z"
   },
   "changes": [
     {
@@ -1371,7 +1371,7 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 82,
+          "count": 83,
           "examples": [
             "Tornado F.3 Late",
             "Sky Sabre (TEL)",
@@ -1429,7 +1429,7 @@
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 82,
+        "threatAddedCount": 83,
         "preyLostCount": 135,
         "preyGainedCount": 0
       }
@@ -2458,7 +2458,7 @@
           "examples": []
         },
         "newThreatsAddedAbove": {
-          "count": 44,
+          "count": 45,
           "examples": [
             "Tornado F.3 Late",
             "Sky Sabre (TEL)",
@@ -2481,7 +2481,7 @@
           "count": 0,
           "examples": []
         },
-        "summary": "Pushed up to 12.3 and exposed to 44 new higher-tier threats while losing 66 downtier targets."
+        "summary": "Pushed up to 12.3 and exposed to 45 new higher-tier threats while losing 66 downtier targets."
       },
       "telemetry": {
         "winRateBefore": 52.8,
@@ -2494,14 +2494,14 @@
         "telemetrySource": "StatShark / Community Post-Patch Telemetry"
       },
       "community": {
-        "consensusVerdict": "Compressed upwards: Uprated to 12.3, introducing 44+ new higher-tier counters into its matchmaker spread.",
+        "consensusVerdict": "Compressed upwards: Uprated to 12.3, introducing 45+ new higher-tier counters into its matchmaker spread.",
         "communityTags": [
           "📈 StatShark Telemetry",
           "🎥 YouTube Meta Consensus",
           "💬 r/Warthunder & Forum"
         ],
         "threatEscapedCount": 0,
-        "threatAddedCount": 44,
+        "threatAddedCount": 45,
         "preyLostCount": 66,
         "preyGainedCount": 0
       }
