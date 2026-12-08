@@ -37412,14 +37412,14 @@
       "rb": 11,
       "sb": 11
     },
-    "vehicleClass": "light_tank",
-    "branch": "army",
-    "imageFolder": "tanks",
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
     "imageId": "jp_mmpm",
     "isPremium": false,
     "isSquadron": false,
     "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/jp_mmpm.png",
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/jp_mmpm.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/jp_mmpm"
   },
   {
