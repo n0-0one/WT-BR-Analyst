@@ -21804,6 +21804,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/arado-234"
   },
   {
+    "id": "germ_sub_type_21",
+    "name": "Type XXI",
+    "nation": "germany",
+    "rank": 5,
+    "br": {
+      "ab": 6.3,
+      "rb": 6.3,
+      "sb": 6.3
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "germ_sub_type_21",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_sub_type_21.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_sub_type_21"
+  },
+  {
     "id": "he-162a-2",
     "name": "He 162 A-2",
     "nation": "germany",
@@ -22926,6 +22946,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/germ_cruiser_admiral_scheer"
   },
   {
+    "id": "germ_sub_type_7c_41",
+    "name": "U292",
+    "nation": "germany",
+    "rank": 4,
+    "br": {
+      "ab": 5.7,
+      "rb": 5.7,
+      "sb": 5.7
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "germ_sub_type_7c_41",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_sub_type_7c_41.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_sub_type_7c_41"
+  },
+  {
     "id": "ju-188a-2",
     "name": "Ju 188 A-2",
     "nation": "germany",
@@ -23044,6 +23084,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_destroyer_lutjens_class_lutjens.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/germ_destroyer_lutjens_class_lutjens"
+  },
+  {
+    "id": "germ_sub_type_7b",
+    "name": "U45",
+    "nation": "germany",
+    "rank": 4,
+    "br": {
+      "ab": 5.3,
+      "rb": 5.3,
+      "sb": 5.3
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "germ_sub_type_7b",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_sub_type_7b.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_sub_type_7b"
   },
   {
     "id": "fw-190c",
@@ -24088,26 +24148,6 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/germ_destroyer_class1942_z51"
   },
   {
-    "id": "germ_sub_type_21",
-    "name": "Type XXI",
-    "nation": "germany",
-    "rank": 3,
-    "br": {
-      "ab": 4.7,
-      "rb": 4.7,
-      "sb": 4.7
-    },
-    "vehicleClass": "bluewater",
-    "branch": "fleet",
-    "imageFolder": "ships",
-    "imageId": "germ_sub_type_21",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_sub_type_21.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/germ_sub_type_21"
-  },
-  {
     "id": "p-47d_luftwaffe",
     "name": "▀P-47D",
     "nation": "germany",
@@ -24650,6 +24690,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_destroyer_class1939_t31.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/germ_destroyer_class1939_t31"
+  },
+  {
+    "id": "germ_sub_type_7",
+    "name": "U27",
+    "nation": "germany",
+    "rank": 3,
+    "br": {
+      "ab": 4,
+      "rb": 4,
+      "sb": 4
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "germ_sub_type_7",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_sub_type_7.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_sub_type_7"
   },
   {
     "id": "bf-110g-2",
@@ -51432,6 +51492,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/us_cruiser_oregon_class"
   },
   {
+    "id": "us_sub_tang",
+    "name": "Type Tang",
+    "nation": "usa",
+    "rank": 5,
+    "br": {
+      "ab": 6.3,
+      "rb": 6.3,
+      "sb": 6.3
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_sub_tang",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_sub_tang.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_sub_tang"
+  },
+  {
     "id": "us_frigate_buckley_class_coolbaugh",
     "name": "USS Coolbaugh",
     "nation": "usa",
@@ -52919,6 +52999,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/us_destroyer_forrestsherman_class"
   },
   {
+    "id": "us_sub_porpoise",
+    "name": "USS Porpoise",
+    "nation": "usa",
+    "rank": 4,
+    "br": {
+      "ab": 5.3,
+      "rb": 5.3,
+      "sb": 5.3
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_sub_porpoise",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_sub_porpoise.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_sub_porpoise"
+  },
+  {
     "id": "b-17g",
     "name": "B-17G-60-VE",
     "nation": "usa",
@@ -54002,26 +54102,6 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_destroyer_fletcher_cowell.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/us_destroyer_fletcher_cowell"
-  },
-  {
-    "id": "us_sub_tang",
-    "name": "Type Tang",
-    "nation": "usa",
-    "rank": 3,
-    "br": {
-      "ab": 4.7,
-      "rb": 4.7,
-      "sb": 4.7
-    },
-    "vehicleClass": "bluewater",
-    "branch": "fleet",
-    "imageFolder": "ships",
-    "imageId": "us_sub_tang",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_sub_tang.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/us_sub_tang"
   },
   {
     "id": "p-47d",
