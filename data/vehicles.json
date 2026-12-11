@@ -17008,7 +17008,7 @@
   },
   {
     "id": "fr_destroyer_jurien_de_la_graviere_class_duchaffault",
-    "name": "Duchaffault",
+    "name": "Jurien de la Gravière",
     "nation": "france",
     "rank": 2,
     "br": {
@@ -21924,6 +21924,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/germ_battleship_nassau"
   },
   {
+    "id": "germ_sub_type_9c_40",
+    "name": "U-167",
+    "nation": "germany",
+    "rank": 5,
+    "br": {
+      "ab": 6,
+      "rb": 6,
+      "sb": 6
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "germ_sub_type_9c_40",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/germ_sub_type_9c_40.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/germ_sub_type_9c_40"
+  },
+  {
     "id": "germ_frigate_koln",
     "name": "Köln",
     "nation": "germany",
@@ -22947,7 +22967,7 @@
   },
   {
     "id": "germ_sub_type_7c_41",
-    "name": "U292",
+    "name": "U-292",
     "nation": "germany",
     "rank": 4,
     "br": {
@@ -23087,7 +23107,7 @@
   },
   {
     "id": "germ_sub_type_7b",
-    "name": "U45",
+    "name": "U-45",
     "nation": "germany",
     "rank": 4,
     "br": {
@@ -24693,7 +24713,7 @@
   },
   {
     "id": "germ_sub_type_7",
-    "name": "U27",
+    "name": "U-27",
     "nation": "germany",
     "rank": 3,
     "br": {
@@ -36851,7 +36871,7 @@
   },
   {
     "id": "f_16bm_indonesia",
-    "name": "F 16bm Indonesia",
+    "name": "◥F-16BM",
     "nation": "japan",
     "rank": 8,
     "br": {
@@ -46964,7 +46984,7 @@
       "rb": 1,
       "sb": 1
     },
-    "vehicleClass": "medium_tank",
+    "vehicleClass": "light_tank",
     "branch": "army",
     "imageFolder": "tanks",
     "imageId": "sw_aero_mr_vp",
@@ -51512,6 +51532,26 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/us_sub_tang"
   },
   {
+    "id": "us_sub_dolphin",
+    "name": "USS Dolphin",
+    "nation": "usa",
+    "rank": 5,
+    "br": {
+      "ab": 5.7,
+      "rb": 5.7,
+      "sb": 5.7
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_sub_dolphin",
+    "isPremium": false,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_sub_dolphin.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_sub_dolphin"
+  },
+  {
     "id": "us_frigate_buckley_class_coolbaugh",
     "name": "USS Coolbaugh",
     "nation": "usa",
@@ -52755,6 +52795,26 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_cruiser_juneau_class.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/us_cruiser_juneau_class"
+  },
+  {
+    "id": "us_sub_plunger",
+    "name": "USS Plunger",
+    "nation": "usa",
+    "rank": 4,
+    "br": {
+      "ab": 5.7,
+      "rb": 5.7,
+      "sb": 5.7
+    },
+    "vehicleClass": "bluewater",
+    "branch": "fleet",
+    "imageFolder": "ships",
+    "imageId": "us_sub_plunger",
+    "isPremium": true,
+    "isSquadron": false,
+    "isEvent": false,
+    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/ships/us_sub_plunger.png",
+    "wikiUrl": "https://wiki.warthunder.com/unit/us_sub_plunger"
   },
   {
     "id": "us_m1_carbine",
@@ -68158,7 +68218,7 @@
       "rb": 1,
       "sb": 1
     },
-    "vehicleClass": "medium_tank",
+    "vehicleClass": "light_tank",
     "branch": "army",
     "imageFolder": "tanks",
     "imageId": "ussr_aero_nkl_26",
@@ -68178,7 +68238,7 @@
       "rb": 1,
       "sb": 1
     },
-    "vehicleClass": "medium_tank",
+    "vehicleClass": "light_tank",
     "branch": "army",
     "imageFolder": "tanks",
     "imageId": "ussr_aero_nkl_26_42",
