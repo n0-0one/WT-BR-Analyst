@@ -49638,26 +49638,6 @@
     "wikiUrl": "https://wiki.warthunder.com/unit/us_m1296_dragoon"
   },
   {
-    "id": "us_mp5n_standard",
-    "name": "Mp5n Standard",
-    "nation": "usa",
-    "rank": 6,
-    "br": {
-      "ab": 9.3,
-      "rb": 9.3,
-      "sb": 9.3
-    },
-    "vehicleClass": "medium_tank",
-    "branch": "army",
-    "imageFolder": "tanks",
-    "imageId": "us_mp5n_standard",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/us_mp5n_standard.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/us_mp5n_standard"
-  },
-  {
     "id": "us_m16a2_ar",
     "name": "M16a2 Ar",
     "nation": "usa",
@@ -58977,26 +58957,6 @@
     "isEvent": false,
     "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/asm_val.png",
     "wikiUrl": "https://wiki.warthunder.com/unit/asm_val"
-  },
-  {
-    "id": "ussr_ppk_20_standard",
-    "name": "Ppk 20 Standard",
-    "nation": "ussr",
-    "rank": 7,
-    "br": {
-      "ab": 10.7,
-      "rb": 10.7,
-      "sb": 10.7
-    },
-    "vehicleClass": "medium_tank",
-    "branch": "army",
-    "imageFolder": "tanks",
-    "imageId": "ussr_ppk_20_standard",
-    "isPremium": false,
-    "isSquadron": false,
-    "isEvent": false,
-    "imageUrl": "https://raw.githubusercontent.com/gszabi99/War-Thunder-Datamine/master/tex.vromfs.bin_u/tanks/ussr_ppk_20_standard.png",
-    "wikiUrl": "https://wiki.warthunder.com/unit/ussr_ppk_20_standard"
   },
   {
     "id": "rpk_74m",
